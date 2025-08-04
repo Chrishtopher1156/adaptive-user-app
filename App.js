@@ -35,7 +35,6 @@ const App = () => {
     setGuessRounds(numberOfRounds);
   }
 
-
   function startNewGameHandler() {
     setUserNumber(null);
     setGuessRounds(0);
